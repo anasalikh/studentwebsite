@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latest</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f8fb;
+            color: #333;
+        }
+
+        header {
+            background: #0a0a0a;
+            padding: 30px;
+            text-align: center;
+            color: rgb(246, 241, 231);
+            height: 150px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            padding-bottom: 3px;
+            margin-top: 2px;
+            font-size: 79px;
+        }
+
+        a {
+            position: relative;
+        }
+
+        a::before {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #f1c40f, #e74c3c);
+            border-radius: 0;
+            transition: all 0.5s ease-in-out;
+        }
+
+        a:hover::before {
+            width: 100%;
+            border-radius: 50%;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 20px auto;
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            width: 300px;
+            text-align: center;
+            padding: 20px;
+            width: 300px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h2 {
+            margin: 15px 0;
+            font-size: 20px;
+        }
+
+        .price {
+            color: #e74c3c;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .features {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0;
+            text-align: center;
+        }
+
+        .features li {
+            margin: 7px 0;
+        }
+
+        button {
+            background: #2d5cd3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #1e9ecd;
+        }
+
+
+        /* footer */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .footer {
+            border-top: 1px solid #ddd;
+            background: #fff;
+        }
+
+        .footer-top {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            border-bottom: 1px solid #ddd;
+        }
+
+        .column {
+            padding: 40px 25px;
+            border-right: 1px solid #ddd;
+        }
+
+        .column:last-child {
+            border-right: none;
+        }
+
+        .column h3 {
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .column ul {
+            list-style: none;
+        }
+
+        .column ul li {
+            margin-bottom: 16px;
+        }
+
+        .column ul li a {
+            text-decoration: none;
+            color: #000;
+            font-size: 15px;
+            transition: .3s;
+        }
+
+        .column ul li a:hover {
+            color: #007aff;
+        }
+
+        .copyright {
+            padding: 25px;
+            border-bottom: 1px solid #ddd;
+            font-size: 14px;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 25px;
+            flex-wrap: wrap;
+        }
+
+        .left-links {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .left-links a {
+            text-decoration: none;
+            color: #000;
+            font-size: 14px;
+        }
+
+        .social {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .social span {
+            margin-right: 10px;
+            font-size: 15px;
+        }
+
+        .social a {
+            width: 35px;
+            height: 35px;
+            border: 1px solid #000;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #000;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .social a:hover {
+            background: #000;
+            color: #fff;
+        }
+
+        /* Responsive */
+
+        @media(max-width:991px) {
+
+            .footer-top {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media(max-width:600px) {
+
+            .footer-top {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .left-links {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>CELLINFO.COM</h1>
+    </header>
+
+
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="home.html">Home</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="latest.html">Latest Phones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="compare.html">Compare</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="brands.html" role="button"
+                            data-bs-toggle="dropdown">Mobile brands</a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item" href="samsung.html">Samsung</a>
+                            </li>
+                            <li><a class="dropdown-item" href="apple.html">Apple</a></li>
+                            <li><a class="dropdown-item" href="tecno.html">Tecno</a></li>
+                            <li><a class="dropdown-item" href="samsung.html">Samsung</a></li>
+                            <li><a class="dropdown-item" href="infinix.html">Infinix</a></li>
+                            <li><a class="dropdown-item" href="vivo.html">Vivo</a></li>
+                            <li><a class="dropdown-item" href="xiaomi.html">Xiaomi</a></li>
+                            <li><a class="dropdown-item" href=""></a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <h1 class="samsung text-center font-weight-bold font-size-100% mt-5">Latest Phones</h1>
+
+
+    <div class="container col-12">
+
+        <div class="card">
+
+            <!-- samsung s26 ultra -->
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO7OB70Xzs_BSeW06_znHsE7HP5JAo2WV5Kxnx0Dwbhg&s=10"
+                alt="Galaxy S26 Ultra" />
+            <h2>Samsung Galaxy S26 Ultra</h2>
+            <p class="price">PKR 659,999</p>
+
+            <ul class="features">
+                <li>7.1 Dynamic AMOLED Display,
+                </li>
+            </ul>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+                Details
+            </button>
+
+        </div>
+
+        <div class="card">
+            <!-- samsung s20 ultra -->
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZYwZ8Wpq6Z49rftdExbRa4AVVuvgeU8faplcGs6hoxw&s=10"
+                alt="Glaxy S20 Ultra" />
+            <h2>Samsung Glaxy S20 Ultra</h2>
+            <p class="price">PKR 129,999</p>
+
+            <ul class="features">
+                <li>7.0 Super Display</li>
+            </ul>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+                Detailes
+            </button>
+        </div>
+
+
+        <!-- iphone13 pro max -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXKurr64eYPZu-t9p8rI8IUwPupR_BV3nnJP_HGfiG_g&s=10"
+                alt="iphone 13 pro max" />
+            <h2>iPhone 13 Pro Max</h2>
+            <p class="price">PKR 180,999</p>
+
+            <ul class="features">
+                <li>6.7-inch Super Retina XDR display</li>
+                <li>A14 Bionic chip</li>
+                <li>Triple-camera system with Night mode</li>
+                <li>256 GB storage</li>
+            </ul>
+            <button>Details</button>
+        </div>
+
+
+        <!-- iphone17 pro max -->
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKW5xwHLRWLAhi_7bnlSyTS3e1H0wFBByZ1wG4Ue1v_Q&s=10"
+                alt="iphone 17 pro max" />
+            <h2>iPhone 17 Pro Max</h2>
+            <p class="price">PKR 460,999</p>
+
+            <ul class="features">
+                <li>6.7-inch Super Retina XDR display</li>
+                <li>A17 Bionic chip</li>
+                <li>Triple-camera system with Night mode</li>
+                <li>256/512 GB storage</li>
+            </ul>
+            <button>Details</button>
+        </div>
+
+
+        <!-- iphone16 pro max -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHWc0YGhCPnjKUHcLzpnsSGTZsxlUvKTjbuBNJMlg39A&s=10"
+                alt="iphone 16 pro max" />
+            <h2>iPhone 16 Pro Max</h2>
+            <p class="price">PKR 360,999</p>
+
+            <ul class="features">
+                <li>6.7-inch Super Retina XDR display</li>
+                <li>A16 Bionic chip</li>
+                <li>Triple-camera system with Night mode</li>
+                <li>256/128 GB storage</li>
+            </ul>
+            <button>Details</button>
+        </div>
+
+
+        <!-- Infinix Note 50 Pro -->
+        <div class="card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbzHEyJu61o9BqUipZVLnRKw1N04UeoR8O1u5g71NdKw&s=10">
+
+            <h2>Infinix Note 50 Pro</h2>
+            <p class="price">PKR 84,999</p>
+            <ul class="features">
+                <li>6.78-inch AMOLED Display</li>
+                <li>MediaTek Helio G100</li>
+                <li>108MP AI Camera</li>
+                <li>12GB RAM / 256GB Storage</li>
+            </ul>
+
+            <button>Details</button>
+        </div>
+
+
+        <!-- Infinix Zero 40 -->
+        <div class="card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR3t2hG8kLt1pkT8153epJ31QzD5zWiKXBJk5GJGml-A&s=10">
+
+            <h2>Infinix Zero 40</h2>
+            <p class="price">PKR 119,999</p>
+            <ul class="features">
+                <li>6.78-inch AMOLED Display</li>
+                <li>Dimensity 8200</li>
+                <li>108MP OIS Camera</li>
+                <li>12GB RAM / 512GB Storage</li>
+            </ul>
+            <button>Details</button>
+        </div>
+
+
+        <!-- Techno Spark 40 PRO-->
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLQhdeDDn6ePEkIITbFyYEP-Dw52V3qi0W7yAdCee9ww&s=10"
+                alt="Techno Spark 40 PRO" />
+            <h2>Techno Spark 40 PRO</h2>
+            <p class="price">PKR 180,999</p>
+            <ul class="features">
+                <li>6.78-inch AMOLED 144Hz display</li>
+                <li>MediaTek Helio G100 Ultimate processor</li>
+                <li>50MP AI rear camera</li>
+                <li>128 GB storage</li>
+            </ul>
+            <button>Details</button>
+        </div>
+
+
+        <!-- Techno Spark 50-->
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6Mv-HtAMl-T-T1trDbya1TSc1ycQHQ7rUPkGkGgaHkA&s"
+                alt=" Techno Spark 50" />
+            <h2> Techno Spark 50</h2>
+            <p class="price">PKR 34,999</p>
+            <ul class="features">
+                <li>6.67-inch IPS LCD 120Hz display</li>
+                <li>MediaTek Helio G91 processor</li>
+                <li>50MP AI rear camera</li>
+                <li>128 GB storage</li>
+            </ul>
+            <button>Details</button>
+        </div>
+
+        <!-- Vivo V50 -->
+
+        <div class="card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_v8hsQrFTdOvgu9sJnPf9OxVRRda18ueD2f0RUuWyew&s">
+
+            <h2>Vivo V50</h2>
+
+            <p class="price">PKR 139,999</p>
+
+            <ul class="features">
+                <li>6.77-inch AMOLED Display</li>
+                <li>Snapdragon 7 Gen 3</li>
+                <li>50MP + 50MP Dual Camera</li>
+                <li>12GB RAM / 256GB Storage</li>
+            </ul>
+
+            <button>Details</button>
+        </div>
+
+        <!-- Vivo X100 -->
+
+        <div class="card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4OQ7Gptce5vBg5y-MczkV1Pks_6mTfj9yRYLk55oP9Q&s=10">
+
+            <h2>Vivo X100</h2>
+
+            <p class="price">PKR 229,999</p>
+
+            <ul class="features">
+                <li>6.78-inch AMOLED Display</li>
+                <li>Dimensity 9300</li>
+                <li>ZEISS Triple Camera</li>
+                <li>16GB RAM / 512GB Storage</li>
+            </ul>
+
+            <button>Details</button>
+        </div>
+
+
+        <!-- Vivo Y29 -->
+
+        <div class="card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBDEyB3yp2hzXczE3KCJScuSN6w8GQuMY5sX0qI0-Q0A&s=10">
+
+            <h2>Vivo Y29</h2>
+
+            <p class="price">PKR 54,999</p>
+
+            <ul class="features">
+                <li>6.68-inch LCD Display</li>
+                <li>Snapdragon 685</li>
+                <li>50MP AI Camera</li>
+                <li>8GB RAM / 256GB Storage</li>
+            </ul>
+
+            <button>Details</button>
+        </div>
+
+        <!-- xiaomi 17 pro max -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCPfDrjmzrt4RV00rQijAo88yqh7ri9bRvJD_BnCouYA&s=10"
+                alt="Xiaomi 17 Pro Max" />
+            <h2>Xiaomi 17t Pro</h2>
+            <p class="price">PKR 320,999</p>
+            <ul class="features">
+                <li>6.81" Display</li>
+                <li>Snapdragon 9 Gen 2</li>
+                <li>256/512 SSD</li>
+            </ul>
+            <button class="btn btn-primary">Details</button>
+        </div>
+
+
+        <!-- xiaomi 15 pro max -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3hrehlp1JMoBw1u8Rcplg3BMmtizgm9boypUhuJK3WQ&s"
+                alt="Xiaomi 15 Pro Max" />
+            <h2>Xiaomi 15t Pro</h2>
+            <p class="price">PKR 210,999</p>
+            <ul class="features">
+                <li>6.5" Display</li>
+                <li>Snapdragon 8 Gen 2</li>
+                <li>256/512 SSD</li>
+            </ul>
+            <button class="btn btn-primary">Details</button>
+        </div>
+
+
+        <!-- xiaomi 16 pro max -->
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVhYmWGCr0W495SNxquES6vKJjOSIaH_C16RoNpEYj5A&s=10"
+                alt="Xiaomi 16 Pro Max" />
+            <h2>Xiaomi 16t Pro</h2>
+            <p class="price">PKR 288,999</p>
+            <ul class="features">
+                <li>6.7" Display</li>
+                <li>Snapdragon 8 Gen 2</li>
+                <li>256/512 SSD</li>
+            </ul>
+            <button class="btn btn-primary">Details</button>
+        </div>
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+    <footer class="footer mt-5">
+
+        <div class="footer-top">
+
+            <div class="column">
+                <ul>
+                    <li><a href="#">Shop Home</a></li>
+                    <li><a href="#">Buy Direct Get More</a></li>
+                    <li><a href="#">Smartphone</a></li>
+                    <li><a href="#">AI Living</a></li>
+                    <li><a href="#">SmartThings</a></li>
+                    <li><a href="#">New and featured</a></li>
+                    <li><a href="#">Wearables</a></li>
+                    <li><a href="#">Tablets</a></li>
+                    <li><a href="#">Explore</a></li>
+                </ul>
+            </div>
+
+            <div class="column">
+                <ul>
+                    <li><a href="#">Galaxy Smartphone</a></li>
+                    <li><a href="#">Galaxy Tab</a></li>
+                    <li><a href="#">Galaxy Watch</a></li>
+                    <li><a href="#">Galaxy Buds</a></li>
+                    <li><a href="#">TVs</a></li>
+                    <li><a href="#">Projectors</a></li>
+                    <li><a href="#">Refrigerators</a></li>
+                    <li><a href="#">Laundry</a></li>
+                    <li><a href="#">Monitors</a></li>
+                </ul>
+            </div>
+
+            <div class="column">
+                <ul>
+                    <li><a href="#">Support Home</a></li>
+                    <li><a href="#">Manual & Software</a></li>
+                    <li><a href="#">Search Support</a></li>
+                    <li><a href="#">Warranty Information</a></li>
+                    <li><a href="#">Service Center</a></li>
+                    <li><a href="#">Book a Repair</a></li>
+                    <li><a href="#">Track my Repair</a></li>
+                    <li><a href="#">Repair Cost</a></li>
+                    <li><a href="#">Chat</a></li>
+                    <li><a href="#">Call</a></li>
+                </ul>
+            </div>
+
+            <div class="column">
+                <ul>
+                    <li><a href="#">Orders</a></li>
+                    <li><a href="#">My Page</a></li>
+                    <li><a href="#">My Products</a></li>
+                    <li><a href="#">Vouchers</a></li>
+                </ul>
+            </div>
+
+            <div class="column">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#">Company Info</a></li>
+                    <li><a href="#">Business Area</a></li>
+                    <li><a href="#">Brand Identity</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                    <li><a href="#">Newsroom</a></li>
+                    <li><a href="#">Ethics</a></li>
+                    <li><a href="#">Samsung Design</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            Copyright © 1995-2026 Samsung. All rights reserved.
+        </div>
+
+        <div class="footer-bottom">
+
+            <div class="left-links">
+                <a href="#">Pakistan/English</a>
+                <a href="#">Privacy</a>
+                <a href="#">Legal</a>
+                <a href="#">Sitemap</a>
+                <a href="#">Terms and Conditions of Sale</a>
+            </div>
+
+            <div class="social">
+                <span>Stay in the Loop?</span>
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+
+            </div>
+
+        </div>
+
+    </footer>
+</body>
+
+</html>

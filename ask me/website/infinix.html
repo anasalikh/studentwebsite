@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infinix</title>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f4f8fb;
+        color: #333;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+      }
+
+    header {
+        background: #0a0a0a;
+        padding: 30px;
+        text-align: center;
+        color: rgb(246, 241, 231);
+        height: 150px;
+      }
+      header h1 {
+        font-size: 40px;
+        text-align: center;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        padding-bottom: 3px;
+        margin-top: 2px;
+        font-size: 79px;
+      }
+
+      
+a {
+    position: relative;
+  }
+  
+  a::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #F1C40F, #E74C3C);
+    border-radius: 0;
+    transition: all 0.5s ease-in-out;
+  }
+  
+  a:hover::before {
+    width: 100%;
+    border-radius: 50%;
+  }
+ 
+      .apple{
+        text-align: center;
+      margin-top: 20px;
+      font-size: 50px;
+      color: #154460;
+      padding: 10px;
+      border-radius: 5px;
+      }
+      .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 20px auto;
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      width: 300px;
+      text-align: center;
+      padding: 20px;
+      width: 300px;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .card h2 {
+      margin: 15px 0;
+      font-size: 20px;
+    }
+
+    .price {
+      color: #e74c3c;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .features {
+      list-style: none;
+      padding: 0;
+      margin: 15px 0;
+      text-align: center;
+    }
+
+    .features li {
+      margin: 7px 0;
+    }
+
+    button {
+      background: #2d5cd3;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #1e9ecd;
+    }
+
+    /* footer */
+      *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+.footer{
+    border-top:1px solid #ddd;
+    background:#fff;
+}
+
+.footer-top{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    border-bottom:1px solid #ddd;
+}
+
+.column{
+    padding:40px 25px;
+    border-right:1px solid #ddd;
+}
+
+.column:last-child{
+    border-right:none;
+}
+
+.column h3{
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.column ul{
+    list-style:none;
+}
+
+.column ul li{
+    margin-bottom:16px;
+}
+
+.column ul li a{
+    text-decoration:none;
+    color:#000;
+    font-size:15px;
+    transition:.3s;
+}
+
+.column ul li a:hover{
+    color:#007aff;
+}
+
+.copyright{
+    padding:25px;
+    border-bottom:1px solid #ddd;
+    font-size:14px;
+}
+
+.footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 25px;
+    flex-wrap:wrap;
+}
+
+.left-links{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.left-links a{
+    text-decoration:none;
+    color:#000;
+    font-size:14px;
+}
+
+.social{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.social span{
+    margin-right:10px;
+    font-size:15px;
+}
+
+.social a{
+    width:35px;
+    height:35px;
+    border:1px solid #000;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#000;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.social a:hover{
+    background:#000;
+    color:#fff;
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.footer-top{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+.footer-top{
+    grid-template-columns:1fr;
+}
+
+.footer-bottom{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:20px;
+}
+
+.left-links{
+    flex-direction:column;
+    gap:10px;
+}
+
+}
+
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>CELLINFO.COM</h1>
+    </header>
+
+     <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="home.html">Home</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapsibleNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+          <ul class="navbar-nav">
+            
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="brands.html"
+                role="button"
+                data-bs-toggle="dropdown"
+                >Mobile brands</a
+              >
+              <ul class="dropdown-menu">
+              
+                <li><a class="dropdown-item" href="apple.html">Apple</a></li>
+                <li><a class="dropdown-item" href="tecno.html">Tecno</a></li>
+                <li><a class="dropdown-item" href="samsung.html">Samsung</a></li>
+                <li><a class="dropdown-item" href="infinix.html">Infinix</a></li>
+                <li><a class="dropdown-item" href="vivo.html">Vivo</a></li>
+                <li><a class="dropdown-item" href="xiaomi.html">Xiaomi</a></li>
+                <li><a class="dropdown-item" href=""></a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <h1 class="apple">Infinix mobiles</h1>
+    
+    <div class="container">
+
+  <!-- Infinix Note 50 Pro -->
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbzHEyJu61o9BqUipZVLnRKw1N04UeoR8O1u5g71NdKw&s=10">
+
+    <h2>Infinix Note 50 Pro</h2>
+
+    <p class="price">PKR 84,999</p>
+
+    <ul class="features">
+      <li>6.78-inch AMOLED Display</li>
+      <li>MediaTek Helio G100</li>
+      <li>108MP AI Camera</li>
+      <li>12GB RAM / 256GB Storage</li>
+    </ul>
+
+    <button>Details</button>
+  </div>
+
+  <!-- Infinix Note 50 -->
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTjhtjmTz4rrf-WK004oBlFshwjolmuUKYobZpm6vrqQ&s">
+
+    <h2>Infinix Note 50</h2>
+
+    <p class="price">PKR 69,999</p>
+
+    <ul class="features">
+      <li>6.78-inch AMOLED Display</li>
+      <li>Helio G100 Ultimate</li>
+      <li>50MP AI Camera</li>
+      <li>8GB RAM / 256GB Storage</li>
+    </ul>
+
+    <button>Details</button>
+  </div>
+
+  <!-- Infinix GT 20 Pro -->
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLrn1d7z3hRGXbIOhzjAX8yakd8FWu2mnfa7oNaxilfw&s=10">
+
+    <h2>Infinix GT 20 Pro</h2>
+
+    <p class="price">PKR 99,999</p>
+
+    <ul class="features">
+      <li>6.78-inch 144Hz AMOLED</li>
+      <li>Dimensity 8200 Ultimate</li>
+      <li>108MP OIS Camera</li>
+      <li>12GB RAM / 256GB Storage</li>
+    </ul>
+
+    <button>Details</button>
+  </div>
+
+  <!-- Infinix Zero 40 -->
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR3t2hG8kLt1pkT8153epJ31QzD5zWiKXBJk5GJGml-A&s=10">
+
+    <h2>Infinix Zero 40</h2>
+
+    <p class="price">PKR 119,999</p>
+
+    <ul class="features">
+      <li>6.78-inch AMOLED Display</li>
+      <li>Dimensity 8200</li>
+      <li>108MP OIS Camera</li>
+      <li>12GB RAM / 512GB Storage</li>
+    </ul>
+
+    <button>Details</button>
+  </div>
+
+  <!-- Infinix Zero Flip -->
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe77HFK-ANntbc9EAkps2VZkx4fpjenkZS2n5v4KIHHA&s=10">
+
+    <h2>Infinix Zero Flip</h2>
+
+    <p class="price">PKR 179,999</p>
+
+    <ul class="features">
+      <li>6.9-inch Foldable AMOLED</li>
+      <li>Dimensity 8020</li>
+      <li>50MP Dual Camera</li>
+      <li>8GB RAM / 512GB Storage</li>
+    </ul>
+
+    <button>Details</button>
+  </div>
+
+  <!-- Infinix Hot 50 Pro+ -->
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEnrJd1HXKusKlALKi8jFPVuh7ZNiSk4rbwu306Z6z4Q&s">
+
+    <h2>Infinix Hot 50 Pro+</h2>
+
+    <p class="price">PKR 59,999</p>
+
+    <ul class="features">
+      <li>6.78-inch AMOLED Display</li>
+      <li>Helio G100</li>
+      <li>50MP AI Camera</li>
+      <li>8GB RAM / 256GB Storage</li>
+    </ul>
+
+    <button>Details</button>
+  </div>
+
+  <!-- Infinix Hot 50 -->
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtwetMrYY_oMYsw6Co6Wz-tz5gB6oiUNIal69koWYnig&s">
+
+    <h2>Infinix Hot 50</h2>
+
+    <p class="price">PKR 46,999</p>
+
+    <ul class="features">
+      <li>6.78-inch IPS LCD</li>
+      <li>Helio G100</li>
+      <li>50MP Camera</li>
+      <li>8GB RAM / 128GB Storage</li>
+    </ul>
+
+    <button>Details</button>
+  </div>
+
+  <!-- Infinix Smart 9 -->
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiNNJiUrNrRSPvcmlLdUYEhhPaQNkDqJ4wItL6kEf58Q&s=10">
+
+    <h2>Infinix Smart 9</h2>
+
+    <p class="price">PKR 29,999</p>
+
+    <ul class="features">
+      <li>6.7-inch HD+ Display</li>
+      <li>Unisoc T606</li>
+      <li>13MP AI Camera</li>
+      <li>4GB RAM / 128GB Storage</li>
+    </ul>
+
+    <button>Details</button>
+  </div>
+
+  <!-- Infinix Smart 8 -->
+
+  <div class="card">
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxASEBAQEBAVFRUQEBcVFQ8VFQ8QEA8VFhUWFhUXFxUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OGxAQGS0lHiUtKy0tKy0tLS0vLS0tLS0tLS0tLTctLSstLS0tLS0tLS0rLS0tLS0tKy0tKy0tLS4tLf/AABEIAOsA1wMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAABAECAwUHBgj/xABIEAABAwEBCQsICAYCAwAAAAABAAIDEQQHEiExQVFxcvAFEyIyNGGBkbHB0QYUF1JUobO0FlOCkpPS0+EkM2JzsvEVI0Jj4v/EABoBAAIDAQEAAAAAAAAAAAAAAAAEAQIDBQb/xAAtEQACAQIEBQMDBQEAAAAAAAAAAQIDEQQSMYEhMkFRwQUTIhRSoUJhcbHRI//aAAwDAQACEQMRAD8A7iiIgAiIgAiIgAiIgAiIgAiIgAiIgAiIgAiIgAiIgAiIgAiIgAiIgAiIgAiIgAiKLa34m58J0KG7AZjM3OFTzhnrBR2tzDuUDdTdCCAAzTsZX13MZXRfHCs5Ta6EpXNv5wz1gnnDPWC8rZt0t+NYZ2Pb/QWPA0kLawseMbvcPBZe/L7WXyLubbf25039udQmE5T2LKwq6qvsVyokb+3Om/tzrEit7jIsZd/bnUS17s2WI0ltETCcj3sYT0Erzl0jd19jsLnROvZJXb2x5w3nBc97hkqGMeRXBUBcw8lbnMtoibarZbJ2OtAEgjjdSWjsIMkrqlziCMFMGfNWVaMFeRaNNydkdr+k1g9sg/Fj8U+k1g9sg/Fj8Vy/0XQe3278Zn5E9F0Ht9u/FZ+VZ/W0u/4NPp59jqH0nsHtkH4sfin0msHtkH4sfiuVPuTWUmrrZayc5kiJ6yxRd07me51nidNPbrUxjKVdfRuNSaABojJJJIFAFZYum+Cf4IdCa6HX/pNYPbIPxY/FPpNYPbIPxY/Fce3Kubbm2mITQW61PYSRW+jaQRjBa6MFpGYhTWXJbIDUWy1gjKHxAjpDFLxME7X/AACozZ1T6TWD2yD8WPxT6TWD2yD8WPxXMPRdB7fbvxmflVPRdB7fbvxWflR9VT7h7E+x1ex7tWWU3sVpiefVZIxx6gVPXAvKW5pJFC6ex2yaR8ALxHMQ5zr0VO9yNoWOpWnaF0i5T5QyWywjfnF0kBDDIQAZWuY2SNx5714B52lawqKaujOUHHU9qiIrlQiIgAiIgAodrPDGr3qYtdumSCafVnvVZ6AaHyy8ojZbKHRU32Z+9x1wgOIJLyMoaAT1Lj26UraOlkk3yRzuE9/Ckdz1OIcwwL1t1bfGwWGQ1oySRrjkDntq0n7pC5Rad0iHB2P35c2BTQfwTZE1xZm/5WSKQT2eQxvYeOw0d05xzHAu++QflKLfYmTmgkaTHK0YhI0A1HM4FrgMl9TIvmu0AkOkAIYcALiKnJhzrrdxNkrLHO+hvZJxTnLWAGnXToUVtLkxOq2qe9GA0zuoDeihNcOhX2GdxbV2PIcHCGChwFeQ3T8tbLA4se8uc3A5sbS8t5icQPSr9x/LuxWh4jbIWPdgDJBvd8cwOInmrVKuM75uhpdWse4idXArgVCskvCG2RZg9VzhY8Ddu5HDrT/KTr0FkwRsGZjf8QvO3aj/AAcWmf5SZehsh/62ajewLDF8YR3GMNqzMqq2qVSSQ0XLW+UG4sdsgMEjnNF8HNkYQHsc3ERUEZSNBK2FVQuV4tp3RDSaszW+Te4cVih3mJznVeXue69vnudQVo0ADA1oAAxALaFyxgk4kvc57z7lfjJ3ZWyXBF98lVQNHP2IXgZhp/dTa3FhcpKeC7VPYvPXCh/CSasHw1vJ7SL11ATgPMMS0dwrkkmpB8NOYOpCWbK76CuI6HTkRE+LBERABERABQLcKuGr3qeoVq441e9VloDNdu7uNDaoZbNM2rJBQ0wOaRha5pyEEAjQuCeUtyzdGB53kCeMngvYWtfT+pjiKHRUL6G3QtLImPlkcGsjbfOecTQFzDdy6DK8nzaFjYwcD5r50j+e8aRe9JqoipJfErfieJ8nrl26Foc0Wj/oiBqb4tLue9Y0mp5z710zyukZuZuYyz2XgXzhCx1eE2oLpHk5XEB2HOV57ci6gY5GstkTbw4N9hvg5nOY3E3w0GvMVvbqll853MbaIHB7YXCYObhD4nMLXOBzAODtAKh3zLMW6GhdZrHufZoXS2Xzq1Txb9vLiBFDHnNQanDmJJvsQCgvsth3Xs1pNmsrbJbbLFvu9RkGG0szUAAyUrQEEtxgrPb9z/8AnLNZrRYpYha7NAIZ7JI68caYnsIrQVviDShDsYLaLDBZRuNZ7TarZJD53aLPvEFkhwuNTVz3nBXDekmlAGUqS5aORCR6m5T5QvtVhDpSS+zv3svON7b0OYScpoaE5b2uVe+YuZXItyXwblyTPBHnEoc0Z2NAaDoJqRzUXUWNXOqr/o7Gy5Tnt2jkcWmf5Sdb6yu4DNRvYFo7tQ/g4tM/yk63FmPAZqN7AssTyR3GMNqyTfKl8sZcrb5JoaaMpcrqAY8JzZBpzqKJwKuOIYOcnLTbOo0k7nYMQzeJWVTEKBaNJyJ8k4xVrTIMis345B14fco8bVnaEnPHVJaOxf2oxLr45+7sSiAKpS7nKb48WUk0jDPxXaD2LV3CuSSakHw1ut5qCTmODoWluF8kk1IPhr0XpFKcFJzVr28iGJd7HTkRF2RUIiIAIiIAKBaP5h1Qp6gz/wAw6oVZB0PAXY7eWRWWH/xlmc5+ZwiaC0HmvnA/ZXJ7ZuoXARggAmt8cnSuzXVdwJLZYgYBfTWZ++NYONI0gtkaOelCBlLQMq+cbTOa4agg0zEZ9BVqcllKtcTNaLQTUHJlXa7hdvdLYJYn4RBOQyuGjHtDi3RfX5+0uGtLXMDI2udI51CcJx4AAMp5gvo25T5NOsNga2QUlndvj25WYA1rTzhoFeeqrUfAsjTbv3HrJNIZrNM6zOJreAX8QJx3oqHM0A05lbuDcassUgltMzrQQa3l7eRuP9VSXO0VoulytdQ3uPJhA7isVls8rXVdI5ww4CY6ZaYmhYubLWMO6UNIC1ooBegAYAACMACntCstDK0bz4VkS7XyZfoc7u18ji0z/KTLcWXiM1G9i092vkcWmf5Sdbez8Rmo3sCwxb+EdxjDasuJVrnYCcwJVzlGtct6BzuHUDU+HSufKairscSu7EJri6mYCg7zpJUqNqs3m9JbmPWMh6QpDGLlZJ1HaKuxqVRJGVgWSoCxgHbAsrIxlw+4J2l6Y3xqPZf6KyqXDTXEFmYxAsjQupSoU6XKjBu4c3gu1T2LzFwzkzv7cX+DV6qTiu1T2Lytwvkzv7cXw2p/DPXYWrrQ6iiInBYIiIAIiIAKFOP+wn+lTVDtPHGr3qGD0MMjSRgNCvI+UHkfY7VIX2mwgvOOeJzonv1rw4elexVjglpxs7xdgjLozy3k/wCR9gsrg+CyUeMUjy6V7dDnVp0L1cWiisaFmYFinK/FmnDsZA3QqlvOqBFumVFFQhXK0qrRJzm7ZyOLTP8AKTrb2fiM1G9gWpu2cji1p/lJ1tYOIzUb2BJY3kjuN4XV7FxKxWmK+DeY7diyLOxlRRcmrZrKxu9uJibFwQcrQATzZD3dSxukGIDpPgrxKQcXMRkOcaFjkbShGI4vA866FGKivjoU/kvj58O23WpDVHjUliYKsyNWRqxtWQLOU+wJCXiu1T2Ly9wsfwzz/wCuH4Y8F6iTiu1T2LzNwrksmpB8NOYPrsLYnhY6ciInhQIiIAIiIAKFaP5n2O8qaoVo/mfY7yqyB6FAqOCqEKxqERLQFkarFe1Yo1L0oqK5aoixRFVUQSc5u2cji0z/ACk62UJ4DNQdi1t2zkcWmf5SdbCE8BmoOwJDH8sd/A1hdXsZ4m1wqSwLFB3f7WZoXInqxiTMVrjqL4ZMejPt3KMH5Mhx+I51sC5QpowMIxf4/st8LXy/CWnQrfhYuaynODiOdZmLHDzjBmz7Z1lLcoxdmlNyk5aEr9zIFkCwtKyVVblrFZDwXap7F5i4XyZ/9uH4YXpZDwXap7F5q4XyZ/8Abh+GF0MFo9vIniuh1BERPigREQAREQAUO08cavepih2nj/Z71EtCHoWhCioUvNkxAVwVqBZI1sZVVWAq6q1RBcqJVUJUgc6u2cji0z/KTrYQ8RmoOwLX3bORxaZ/lJ1sIeIzUHYud6jyw38DWF1exJhdiKluUKymtRm7P99qmkYAuXOPDMhiWpicds221FjcdtunaoNz9ttu5YXHbm27Pu52CxS+vdXrvf27NGFZ2Oyj9ioxdtt05ujDe2B5bhGLK3wzHCMHPkqtadZx4PT+gsbAYcWPN4eCByxRvBFR/rSsl9XH15f3TiafECsjuC7VPYvP3C+SSakHw1vZhwTmocOTEtFcK5JJqQfDXQwP6tvIpiuh05ERdAUCIiACIiACiWjj/Z71LUO0ccaveqy0AtVCVUqwpabLRFVVWhVWaNS9VBVlVWq1QGSqpVWgpVSQc9u1cji0z/KTrYwcRmoOwLW3aT/BxaZ/lJ1s4OIzUb2Bc71Llhv4GMNq9i5hoQfdnC20IDhTIVqVsNzuL04PBJ4eSvZq4zPS5htLC00P+9tswiuO23RtSu+tEIe2mI5DmK0M7C0kHJ1f6/fnVa1B03fowpSUjGXbdX7e7mrbXbbp9/OTa47Y8/7+/nVAdttumgC7RtkuZGkg1BofcdIzbYMAUqOYHAcBzZDo8MahX23Ztp0q4Cu1dtsWNVjUlTfDTsZyhbQnPcQHap7FpbhXJJNSD4a2G+kNIOEU6Rgz5dsa19wvkkmpB8Nd702qqilb9vIhiXodOREXUFQiIgAiIgAodp441e9TFDtPHGr3qs9ALCrFdVWEpOTNIgKqoEBVTQuRW1VarRMC6qVVgKqSrXA59do5HFpn+UnW3g4jNQdgWouzH+Dj0z/KTrb2fiM1B2Bc31N/CG/gYw3NLYqVN3PxdKhlSrA7DTPg8Fz6E7TQzLQ2zTg2wrX26EOGHHkOZT6KNPh09q7crSjlkhenwZ56ZpaaH9vdoG1KYq7bc21ONsLUyuNa6QEbHbbpHIq0sj4aHQhJMvDjtttpoBeDttz6ek4sAcNsWLw2Ax3tdtt+3QMBWlE0cTO7iu0H99uuuJQ7hXJJNSH4akuOA6Dpxbf/ACFGuFckk1IPhrrekK2fbycrHRs1udOREXbOeEREAEREAFDtPHGr3qYoVq441e9UqcpKMZViuKtBxpNmkSgVQqBAVVGhVFRCrokqEKtSqsTY8Ddk5HHpn+UnW4s/EZqDsC0t2Pkcemf5Sdbmz8RmoOwLmeqv4Q38GuG5pbF5V0LsKtKtK5EWOG8s0182hxjHz86xWgKDDJiIxj3KVvocOfNnXaoV88bS1FXHK+BCmw4+vx8VrrSzDQrZzNUOQZHYshyjbMpqI2jI1+2XbbPhF7Tp20d3RlcqzRU6cufbMsNKbdaSnT7DUKvRkgu4J1e2tNuq+OFY7hXJJNSD4aoXcE6D2bZdJyKtwrkkmpB8NdL0xWzbeRD1H9O/g6ciIuscwIiIAIiIAKFa+ONXvU1QrXxxq96zq8rJRhJWJzsNFkKg2i/3xtI74YKuIYQ3DhIq4EdWRIyZvFEsKqogQi5VUBRUV0BVFRUKuSkeCuxcjj0zfKWhbmz8RmoOwLS3Y+Rx603yloW4s54DNQdgXJ9YdoU9/Brh+eWxlKtKuVpXFjIbKMdRSWvqKj/SiKrXEYQmqVTLroVlG5KLs6xSMqrmurpzeCoCnPqcvNxXczykZzSK5jjGMFR3wV4v3cvRnWxIqsMkK1WWavFhexrJG4DoPYr7hXJJNSD4akztBaajDQ8IY8WUZdKjXCuSSakHw10MBG2bbyK4t3tudOREXREwiIgAiIgAoNs441e9TlBt+BzTnFFnV5WTHUjlWqrlRIDCCBUVAhFkXKiKi0RKKqiKisWPB3YuRx603yloW2srgWM1G9gWsuvWZzrC14xRym+5myxSQg/ekb0VXO/Je6dvELILXC95iaGtlYW35AwAOa6mECgrVIep4WrXpxdNXab4fyFKpGE3m6nXaqi596W7F9RaOqH86elqxfUWjqh/OuOvTsV9j/H+jX1FL7j3yovAG6zYvqLR1Q/nVPSxYvqLR1Q/nWscBifsf4K+/T7nQVkEmfry9Odc79LNi+otHVD+dPSxYvqLR1Q/nWqwWI+wHXp9zo+1UC5y263YhigtHVD+dZBdesOWC0dUP51eOCxEXdRZV1qfc6BMzgnQexau4VySTUg+GueeUt1cSQvhscL2GRpaZZC0OYDgN61pOGlcNcGZdEuEWd4sUr3CjXSMYw+tvcTWuI0PLm/ZK7OCp1IxfuCeInGTWU6aiInhcIiIAIiIAKyaIOFD+4V6IA15sL8jwdIw+5U8xf6zep3itiiy9mHYtnZrvMX+s3qd4p5g/wBZvU7xWxRHsw7E+5I13mL/AFm9TvFPMH+s3qd4rYop9qIe5I1vmD/Wb1O8U/49/rN6neK2SI9qIe5Luai1bj74x0cl45j2lrmFpLXNIoQRXEudW+4bZXOLopy0E8RwdJe8wcHAnpqeddcRWUUtCHJvU4z6CIvaG/cm/UT0ERe0N+5N+ouzIrFTjPoIi9ob9yb9RPQRF7Q37k36i7MiAOM+giL2lv3Jf1E9A8XtLfuS/qLsyIA4z6B4vaW/cl/UT0Dxe0t+5L+ouzIgDkW59wqyteHTWhzmg4WMaWF3NfOc6nRQ866pudYYoImQwsDI42hrWDAGgKSiACIiACIiACIiACIiACIiACIiACIiACIiACIiACIiACIiACIiACIiACIiACIiACIiAP/Z">
+
+    <h2>Infinix Smart 8</h2>
+
+    <p class="price">PKR 25,999</p>
+
+    <ul class="features">
+      <li>6.6-inch HD+ Display</li>
+      <li>Unisoc T606</li>
+      <li>50MP AI Camera</li>
+      <li>4GB RAM / 64GB Storage</li>
+    </ul>
+
+    <button>Details</button>
+  </div>
+
+</div>
+
+    <nav aria-label="Page navigation example">
+  <ul class="pagination">
+    <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+    <li class="page-item"><a class="page-link" href="#">1</a></li>
+    <li class="page-item"><a class="page-link" href="#">2</a></li>
+    <li class="page-item"><a class="page-link" href="#">3</a></li>
+    <li class="page-item"><a class="page-link" href="#">Next</a></li>
+  </ul>
+</nav>
+
+
+
+
+<footer class="footer mt-5">
+
+    <div class="footer-top">
+
+        <div class="column">
+            <ul>
+                <li><a href="#">Shop Home</a></li>
+                <li><a href="#">Buy Direct Get More</a></li>
+                <li><a href="#">Smartphone</a></li>
+                <li><a href="#">AI Living</a></li>
+                <li><a href="#">SmartThings</a></li>
+                <li><a href="#">New and featured</a></li>
+                <li><a href="#">Wearables</a></li>
+                <li><a href="#">Tablets</a></li>
+                <li><a href="#">Explore</a></li>
+            </ul>
+        </div>
+
+        <div class="column">
+            <ul>
+                <li><a href="#">Galaxy Smartphone</a></li>
+                <li><a href="#">Galaxy Tab</a></li>
+                <li><a href="#">Galaxy Watch</a></li>
+                <li><a href="#">Galaxy Buds</a></li>
+                <li><a href="#">TVs</a></li>
+                <li><a href="#">Projectors</a></li>
+                <li><a href="#">Refrigerators</a></li>
+                <li><a href="#">Laundry</a></li>
+                <li><a href="#">Monitors</a></li>
+            </ul>
+        </div>
+
+        <div class="column">
+            <ul>
+                <li><a href="#">Support Home</a></li>
+                <li><a href="#">Manual & Software</a></li>
+                <li><a href="#">Search Support</a></li>
+                <li><a href="#">Warranty Information</a></li>
+                <li><a href="#">Service Center</a></li>
+                <li><a href="#">Book a Repair</a></li>
+                <li><a href="#">Track my Repair</a></li>
+                <li><a href="#">Repair Cost</a></li>
+                <li><a href="#">Chat</a></li>
+                <li><a href="#">Call</a></li>
+            </ul>
+        </div>
+
+        <div class="column">
+            <ul>
+                <li><a href="#">Orders</a></li>
+                <li><a href="#">My Page</a></li>
+                <li><a href="#">My Products</a></li>
+                <li><a href="#">Vouchers</a></li>
+            </ul>
+        </div>
+
+        <div class="column">
+            <h3>About Us</h3>
+            <ul>
+                <li><a href="#">Company Info</a></li>
+                <li><a href="#">Business Area</a></li>
+                <li><a href="#">Brand Identity</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Investor Relations</a></li>
+                <li><a href="#">Newsroom</a></li>
+                <li><a href="#">Ethics</a></li>
+                <li><a href="#">Samsung Design</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        Copyright © 1995-2026 Samsung. All rights reserved.
+    </div>
+
+    <div class="footer-bottom">
+
+        <div class="left-links">
+            <a href="#">Pakistan/English</a>
+            <a href="#">Privacy</a>
+            <a href="#">Legal</a>
+            <a href="#">Sitemap</a>
+            <a href="#">Terms and Conditions of Sale</a>
+        </div>
+
+        <div class="social">
+            <span>Stay in the Loop?</span>
+
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+
+        </div>
+
+    </div>
+
+</footer>
+  </body>
+</html>
